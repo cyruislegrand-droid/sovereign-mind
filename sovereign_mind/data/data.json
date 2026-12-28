@@ -1,15 +1,3022 @@
 {
-  "generated_at": "2026-12-28T03:08:52.246839+00:00",
+  "generated_at": "2026-12-28T11:38:51.940480+00:00",
   "model": "meta-llama/llama-4-scout-17b-16e-instruct",
   "article_count": 100,
   "articles": [
+    {
+      "id": "3be46826ea12a2e9",
+      "title": "Trump says US has launched ‘precision strike’ on Cuba",
+      "summary": "Cuban government says attack ‘violates international law’",
+      "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T11:32:27+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "18d495c78ee9c30f",
+      "title": "One Dead, Four Injured after Apartment Building Collapses in Western Germany",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357705",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T11:27:54+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "70b2b787004ddf74",
+      "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+      "summary": "The dollar rose after the US launched a “precision” strike on Cuba.",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T11:26:57+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "47c77a319c0b7ad4",
+      "title": "Gold Drops 1% as Fed Rate-hike Bets, Firm Dollar Weigh",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357703",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T11:24:21+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "dc222d12a5979cae",
+      "title": "Saudi Arabia: HUMAIN Chat Records Shortest Average AI Model Response Time",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357697",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T11:07:03+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "1c7641a07efe3857",
+      "title": "Blair’s UK government crafted guidance for media on ‘Islamic terrorism’, documents suggest",
+      "summary": "Blair’s UK government crafted guidance for media on ‘Islamic terrorism’, documents suggest Submitted by Daniel Hilton on Mon, 12/28/2026 - 09:36 A note alongside newly declassified 'counter-terror strategy document' suggests it was sent to Rupert Murdoch Tony Blair attends a news conference with Lebanese Prime Minister Fouad Siniora (not pictured) in Beirut, 11 September 2006, shortly after he was sent the document (Peter MacDiarmid/AFP) Off A Downing Street “counter-terror strategy document” declassified last week appears to show Tony Blair’s government crafting guidance for the media on repo",
+      "link": "https://www.middleeasteye.net/news/blairs-uk-government-crafted-guidance-media-islamic-terrorism-documents-suggest",
+      "source": "Middle East Eye",
+      "published": "2026-12-28T11:00:31+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "eb77059218a60f83",
+      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T11:00:17+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "ecaa9566c1ef659d",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-28T10:58:53+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "32842e83f75ae3e1",
+      "title": "Iran claims 'US defeat on Iran' behind attack on Cuba",
+      "summary": "Iran claims 'US defeat on Iran' behind attack on Cuba Ebrahim Azizi, chairman of the National Security and Foreign Policy Commission of the Iranian parliament, claimed the US attack on Cuba is “an attempt by President Donald Trump to escape the impasse of his defeat in Iran”. Speaking on Iranian state television, Azizi said \"the Americans – and Trump in particular – have taken this action to break out of this impasse and the psychological state it has created.” He called on the government and armed forces of Cuba “to take a lesson from the Iranian people and expel the Americans from their regi",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-claims-us-defeat-iran-behind-attack-cuba",
+      "source": "Middle East Eye",
+      "published": "2026-12-28T10:58:45+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "122500fc242dfc90",
+      "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+      "summary": "Emerging-market stocks and currencies fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China’s access to AI chips become law, reviving trade tensions.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T10:54:15+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "84245b9c5b3a9425",
+      "title": "Cuba Condemns US Attack as Unjustified Aggression, Violation of Int'l Law",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357692",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T10:52:44+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "317456f653dfbab2",
+      "title": "Iran condemns US 'military aggression' against Cuba",
+      "summary": "Iran condemns US 'military aggression' against Cuba Iran's foreign ministry on Monday condemned what it described as US \"military aggression\" against Cuba, after President Donald Trump said Washington had carried out a strike in Havana. \"I have just learnt that the United States has carried out a military act of aggression against Cuba,\" ministry spokesman Esmaeil Baqaei said during a weekly press conference. \"We condemn this crime, this military aggression, in the strongest terms.\"",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-us-military-aggression-against-cuba",
+      "source": "Middle East Eye",
+      "published": "2026-12-28T10:45:32+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "2c0ec7a8dd9caf7b",
+      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+      "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba&#039;s 1959 Communist revolution that toppled US-backed dictator.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T10:44:34+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "b6b443f2b8225e0f",
+      "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+      "summary": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T10:29:51+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "042f59b8236ce4d1",
+      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime&#039;.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T10:29:32+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "5fd6fc4cf3f20bda",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-28T10:28:26+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "a8d4f5c0bc03d786",
+      "title": "'Avengers: Doomsday' Pummels Competition at N. America Box Office",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357675",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T10:23:39+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "e2d90980f7b6bc53",
+      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "summary": "Yemen&#039;s purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T10:15:52+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "cef8ac7048b36bbd",
+      "title": "Cuba: Five Key Moments since the 1959 Revolution",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357669",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T10:12:20+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "a4fb013a1e411f05",
+      "title": "Russian Strikes on Ukraine Kill 4 and Bring New Blackouts in Kyiv",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357668",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T10:10:45+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "43469955aa592ced",
+      "title": "Iran Says Iraq Capable of Resolving Tensions with Armed Factions",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357659",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:57:16+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "9d55b96b170cc54e",
+      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "summary": "After US strikes on Havana, we break down the island&#039;s people, economy, leadership and long feud with Washington.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T09:50:18+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "8e6d4d9f077c1211",
+      "title": "Trump announces US strike on Cuba, threatens further military action if Havana retaliates",
+      "summary": "US President Donald Trump said Monday that American forces had carried out a military strike against a facility in Havana, marking a major escalation in tensions between Washington and Cuba following weeks of threats and increased US military activity in the Caribbean. An Agence France-Presse correspondent reported hearing six explosions in the Cuban capital around [&#8230;] The post Trump announces US strike on Cuba, threatens further military action if Havana retaliates appeared first on HESPRESS English - Morocco News .",
+      "link": "https://en.hespress.com/151868-trump-announces-us-strike-on-cuba-threatens-further-military-action-if-havana-retaliates.html",
+      "source": "Hespress EN",
+      "published": "2026-12-28T09:41:48+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "696d835c74650352",
+      "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+      "summary": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T09:41:47+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "af464074a3bed0dc",
+      "title": "Quake Barrage Hits Off Crete",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357655",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:39:16+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "ffaa4840e5f0c3ec",
+      "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+      "summary": "Singapore has brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T09:37:49+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "ba6b4de1bf380ab8",
+      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+      "summary": "US equity futures fell after President Donald Trump said he won’t block new legislation that curbs China’s access to AI chips and on news that the US launched an airstrike on military sites in Cuba.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T09:37:00+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "360cc711acefeea3",
+      "title": "World Reacts to US Military Strikes on Cuba Announced by Trump",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357652",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:36:29+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "c884c9e45c1f545e",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-28T09:35:35+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "334fa8c993546551",
+      "title": "US launches unprovoked military attack on Cuba after months of economic strangulation",
+      "summary": "US launches unprovoked military attack on Cuba after months of economic strangulation Submitted by Elis Gjevori on Mon, 12/28/2026 - 09:13 Washington bombs Havana after repeated threats to overthrow Cuba’s government Smoke billows from a warehouse of a Cuban naval base in Havana on 28 December 2026, after the US attacked the country (Adalberto Roque/AFP) Off The US launched an act of military aggression against&nbsp;Cuba early on Monday, bombing the capital, Havana, in violation of international law. The attacks followed months of threats by President Donald Trump to overthrow the Caribbean na",
+      "link": "https://www.middleeasteye.net/news/us-launches-unprovoked-military-attack-cuba-after-months-economic-strangulation",
+      "source": "Middle East Eye",
+      "published": "2026-12-28T09:33:12+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "fd09bd61acd71ff9",
+      "title": "European steelmakers oppose EU decision to allow scrap metal exports to Morocco",
+      "summary": "The European Steel Association (EUROFER) has criticized the European Commission’s decision to authorize exports of iron and steel scrap to Morocco and several other countries outside the Organization for Economic Cooperation and Development (OECD), warning that the move could undermine the competitiveness of European steelmakers and the bloc’s efforts to reduce industrial emissions. In a [&#8230;] The post European steelmakers oppose EU decision to allow scrap metal exports to Morocco appeared first on HESPRESS English - Morocco News .",
+      "link": "https://en.hespress.com/151873-european-steelmakers-oppose-eu-decision-to-allow-scrap-metal-exports-to-morocco.html",
+      "source": "Hespress EN",
+      "published": "2026-12-28T09:30:28+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "2fc90de19b457a23",
+      "title": "Saudi Arabia, South Korea to Strengthen Cultural Exchange in Visual Arts",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357649",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:28:53+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "0c6732652a958260",
+      "title": "China Says US Trade Policies Undermining Interests of Own Allies",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357647",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:19:48+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "1e90a48f73dc0155",
+      "title": "Iran Says Received 'Message' from US on Direct Talks",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357645",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:15:42+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "2e756fad6d4c0724",
+      "title": "Russian Oil Exports Beyond China, India Remain Limited in 2026 despite New Market Plans",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357642",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T09:09:47+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "e4bb1eb480808141",
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "summary": "Foreign Ministry insists Taiwan&#039;s identity is separate to China, emphasising &#039;made in Taiwan means made in Taiwan.&#039;",
+      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T09:06:26+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "fab80270c561f201",
+      "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+      "summary": "Listen to Odd Lots on Apple PodcastsListen to Odd Lots on SpotifyWatch Odd Lots on YouTubeSubscribe to the newsletter",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T09:00:17+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "49453b726244e058",
+      "title": "Israeli settler violence and settlement expansion reach record highs in 2026",
+      "summary": "Israeli settler violence and settlement expansion reach record highs in 2026 Submitted by Mera Aladam on Thu, 12/17/2026 - 23:06 More than 2,500 settler attacks against Palestinians have been recorded, as displacement surges and Israel accelerates settlement expansion across the occupied West Bank Israeli settlers watch Palestinian farmers picking olives in the village of Turmus Ayya, north east of Ramallah in the occupied West Bank, on 21 October 2026 (Zain Jaafar/AFP) Off The year 2026 was meant to bring Palestinians &nbsp;some respite following the signing of a ceasefire agreement in Gaza, ",
+      "link": "https://www.middleeasteye.net/news/israeli-settler-violence-2026-reach-record-highs",
+      "source": "Middle East Eye",
+      "published": "2026-12-28T09:00:09+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "b7b3cd02dde08023",
+      "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling (Podcast)",
+      "summary": "Economist, historian, and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others (in academia, on Wall Street, and beyond) think about money and its central role in our world. Sadly, Perry passed away unexpectedly in October. Today’s episode is a tribute to Perry, and to celebrate his life and his work, we’re speaking to three perfect guests — Iñaki Aldasoro, Brendan Greeley, and Nathan Tankus — who knew him",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-podcast",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T09:00:00+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "328622e3710b528a",
+      "title": "Equity Futures Fall, Dollar Gains as US Hits Cuba",
+      "summary": "US equity futures declined and the dollar gained after the US launched a \"precision strike\" against Cuba. Bloomberg's David Savage breaks down the situation. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/equity-futures-fall-dollar-gains-as-us-hits-cuba-video",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T08:56:41+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "b617bcffedc78c24",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "summary": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T08:55:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "67ceee1f50d35807",
+      "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
+      "summary": "President Donald Trump said Monday the US launched an airstrike on military sites in Cuba to neutralize a perceived threat to national security, a move that follows months of escalating tensions. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T08:50:20+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "ba7a2eb5f863b8d6",
+      "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+      "summary": "European natural gas prices gained as the weather in parts of the region is set to turn colder in the coming days.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T08:38:28+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "6cbed5595d95a584",
+      "title": "Smoke rises and explosions heard above Cuba after US strikes",
+      "summary": "Smoke rises and explosions heard above Cuba after US strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T08:35:44+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "e17abef6c658f853",
+      "title": "Dollar Advances as US Strike on Cuba Triggers Haven Demand",
+      "summary": "The dollar’s rally got a fresh boost from geopolitical tensions after a US airstrike on military sites in Cuba fueled demand for haven assets.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T08:29:24+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "58fdbef2b843cc2b",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-28T08:29:23+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "f519aa27f4abb70b",
+      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+      "summary": "Former prime minister vows to try again next month despite facing death sentence",
+      "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T08:27:54+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "b9c7199475282115",
+      "title": "MTN to Pay $540 Million for Additional Spectrum in Nigeria",
+      "summary": "MTN Group Ltd. will pay about 754 billion naira ($540 million) for additional spectrum in Nigeria as Africa’s biggest wireless carrier expands network capacity in its largest market.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/mtn-to-pay-540-million-for-additional-spectrum-in-nigeria",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T08:27:28+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "bdcff9dec9553d79",
+      "title": "Cuba says US attack ‘violates’ international law",
+      "summary": "US said overnight strike destroyed military facility and naval shipyard in Havana",
+      "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+      "source": "FT World",
+      "published": "2026-12-28T08:22:18+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "61fe0c0dbebca8c6",
+      "title": "Hollywood Inches towards Acceptance of AI",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357626",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T08:15:16+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "3703f62f6f022c73",
+      "title": "One Year in, New York Mayor Mamdani Fights for Affordability",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357624",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T08:10:17+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "8a3a77053c6ec2c5",
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "summary": "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:51:47+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "efae9784094654ee",
+      "title": "Trump Says US Hit Military Targets in Cuba",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357618",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:48:26+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "2731240dd961ba52",
+      "title": "Creeping Saltwater is Killing Gambia's Crops",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357617",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:47:22+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "3f24fbdc6b52dd4e",
+      "title": "Automated CPR Robot Designed to Run Non-Stop for 45 Minutes",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357612",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:35:35+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "31e50f0bf72f82ed",
+      "title": "Taiwan Rejects Reported Trump Remarks on 'Inevitable' Chinese Invasion",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357610",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:26:11+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "3f320fc4d253e090",
+      "title": "South Korea Mounts 'All-out Efforts' to Fix Errors in Homegrown AI Service",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357608",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:24:33+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "6aa6631725915888",
+      "title": "Why Netanyahu needs chaos",
+      "summary": "The goal is to bring down the new government but not hold new elections.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:21:08+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "5cf3448a0b5620a5",
+      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+      "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:20:59+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "8090402369d20de2",
+      "title": "Saudi Arabia: Royal Decree Appoints Five Supreme Administrative Court Members",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357607",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:16:08+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "6422fe3cb496b987",
+      "title": "US strikes Cuba live: Trump announces Havana port attacks",
+      "summary": "US President Donald Trump has said the United States launched a strike against Cuba.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:15:58+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "a22c61f7742d35e5",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-28T07:15:27+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "409d85f73025ae6c",
+      "title": "ISS Astronauts Partially Repair Cooling System During 2nd Spacewalk",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357606",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:14:33+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "db93f4c4675e1c88",
+      "title": "US launches strike against Cuba, Trump says",
+      "summary": "US president says attack destroyed a military facility and a naval shipyard in Cuba&#039;s capital, Havana.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:14:26+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "84a807237723ad2f",
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "summary": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:12:14+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "c566c8bf22dc97ac",
+      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+      "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:11:29+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "3367337e4b9c59ea",
+      "title": "Glimmer of hope for Manchester United amid fan protests",
+      "summary": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T07:10:07+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "407f1290b6efd7d2",
+      "title": "After 'Dune' Furor, 'Hamilton' Hits China Problems",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357604",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T07:03:35+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "18f53c88bafcbef0",
+      "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+      "summary": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T07:02:37+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "863a472954190e6d",
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "summary": "Governments can and must go beyond taxing the rich and investing in social services.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T06:52:20+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "7df81e4a9eb0ee73",
+      "title": "Scores Killed and Injured in Stampede Ahead of French Rapper's Concert in Cameroon",
+      "summary": "",
+      "link": "https://english.aawsat.com/node/5357601",
+      "source": "Asharq Al-Awsat",
+      "published": "2026-12-28T06:49:14+00:00",
+      "region": "mena",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "f812d7da302c6f46",
+      "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
+      "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T06:31:39+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "f18e833b42813cd1",
+      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+      "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:54:20+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "4d025e5513c60bbd",
+      "title": "Private equity is coming for your pension pot",
+      "summary": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+      "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:46:01+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "b3678c4a53adab9b",
+      "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+      "summary": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T05:36:29+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "bb5e08d1baf17f2a",
+      "title": "Red rebellion: Fans protest as United climb off bottom of table",
+      "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T05:19:36+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "5b39c0ef9932f8e8",
+      "title": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
+      "summary": "Party wants to give individual pension savers greater choice",
+      "link": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "e5cc1e7cf3c72140",
+      "title": "Slopes on the ropes: are Italy’s small ski resorts worth rescuing?",
+      "summary": "Business at luxury skiing destinations booms, but Italian families complain they are being priced out",
+      "link": "https://www.ft.com/content/6e5e7d26-c1b2-47d4-8581-e9c754bb886f?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "f543e113fe6cf723",
+      "title": "Politicians need to promise less and deliver more",
+      "summary": "The era of offering hope is over — mainstream leaders seeking to stop the far right must adopt the Nike slogan and just do it",
+      "link": "https://www.ft.com/content/87752d42-9b3b-45e0-9697-83ae373f8baf?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "d4cd109c34bc86cb",
+      "title": "London house prices set to fall further in 2027, according to FT poll",
+      "summary": "High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years",
+      "link": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "2ca8e06a2a6f2dda",
+      "title": "Botched mis-selling redress harms UK reputation",
+      "summary": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+      "link": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "ad1fb26f183e6499",
+      "title": "Curator’s pick: ‘Venice from the Lagoon’ by JMW Turner",
+      "summary": "Curator Charlotte Topsfield chooses her favourite work from ‘Turner in January’, a collection of 38 watercolours shown at Edinburgh’s National Galleries of Scotland: National at the start of every year",
+      "link": "https://www.ft.com/content/79388bc7-ced3-4b7d-9ce7-f8d69d4fd91c?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:12+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "f933d24cb8744de7",
+      "title": "America the unexceptional",
+      "summary": "The things that made the country unique are slowly but surely changing",
+      "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:12+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "e539b286703d8087",
+      "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+      "summary": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:12+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "85966de4c7612105",
+      "title": "OpenAI’s rocky road to IPO",
+      "summary": "ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say",
+      "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:11+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "46291017fb0d16cf",
+      "title": "Drinks groups ditch or dilute goals for water use as world gets thirstier",
+      "summary": "Targets are recast or revoked as consumption rises and areas of high risk for water receive more attention",
+      "link": "https://www.ft.com/content/3ce99487-1458-4f55-bf0c-ce84cee092ba",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:02+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "7c1ff2a5467567ca",
+      "title": "Grid delays threaten UK’s switch to electric buses and trucks",
+      "summary": "Transport companies want to be prioritised alongside other heavy industries in net zero push",
+      "link": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:02+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "b4a815155364cb48",
+      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "summary": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+      "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:02+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "c3a622bf6c6a602e",
+      "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+      "summary": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
+      "link": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:02+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "c2d9ef9cd745f101",
+      "title": "The year the UK’s hottest retirement trade cooled",
+      "summary": "Pension risk transfer deals have looked less appetising to US private capital giants facing higher prices and squeezed profit margins",
+      "link": "https://www.ft.com/content/6fe2e0e5-6612-485b-ab2c-5d618b9a4ded?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:02+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "1c518847d1fa37ed",
+      "title": "China puts brakes on infrastructure spending splurge",
+      "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
+      "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:02+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "1a2d8c315175cdcd",
+      "title": "How much of 2027 can Andy Burnham control?",
+      "summary": "The global forces that could make or break the prime minister’s premiership",
+      "link": "https://www.ft.com/content/43d16e36-8aab-4321-ac97-72e15a0a9fe4?syn-25a6b1a6=1",
+      "source": "FT World",
+      "published": "2026-12-28T05:00:00+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "257d73bb366b0756",
+      "title": "Megaspeed Has Until February on Criminal Charges",
+      "summary": "Singapore brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. Avril Hong reports. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+      "source": "Bloomberg Markets",
+      "published": "2026-12-28T04:16:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "39c07fabe378a41b",
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "summary": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T03:55:21+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "14f8399602fc930c",
+      "title": "Japan executes two death-row inmates",
+      "summary": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T03:41:31+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
     {
       "id": "07f35413d04be0b3",
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published": "2026-12-28T02:47:31+00:00",
+      "published": "2026-12-28T03:37:58+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "903b1eed3cd9fa45",
+      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "published": "2026-12-28T03:36:30+00:00",
+      "region": "global",
+      "lang": "en",
+      "body": "",
+      "entities": [],
+      "geo_tags": [],
+      "topics": [],
+      "sentiment": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "risk": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      },
+      "hidden_links": [],
+      "arc_to": [],
+      "arc_strength": {
+        "MA": 0.0,
+        "SA": 0.0,
+        "AE": 0.0
+      }
+    },
+    {
+      "id": "0c3af1051426f4de",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-28T03:10:33+00:00",
       "region": "global",
       "lang": "en",
       "body": "",
@@ -66,3019 +3073,12 @@
       }
     },
     {
-      "id": "2dbbf7c6029837fa",
-      "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
-      "summary": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-28T02:43:06+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
       "id": "e262ac91660955cc",
       "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
       "summary": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
       "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
       "source": "FT World",
       "published": "2026-12-28T02:39:01+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "1384f2ecec5d44d8",
-      "title": "Three explosions in Beirut’s southern suburbs",
-      "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T02:16:37+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "0f4d49f2dbdb0036",
-      "title": "Explosions at 'Shoe Factory' Spark Panic in Beirut’s Southern Suburbs",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357570",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-28T02:15:23+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "27f93202a80e9880",
-      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "summary": "The world&#039;s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T02:04:35+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "8750cfee13173a8d",
-      "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-      "summary": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T02:00:39+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "909ef679b4ebfca4",
-      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-      "summary": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T01:52:16+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "e40beee749cbc5df",
-      "title": "HSBC cracks down on property loans in Hong Kong",
-      "summary": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
-      "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
-      "source": "FT World",
-      "published": "2026-12-28T01:31:51+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "e1474549f4ff8d20",
-      "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-      "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-28T01:30:00+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "486bb6c10fbfcc98",
-      "title": "Third Christmas stampede in Nigeria kills 12",
-      "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T01:29:16+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "6213219d67a84818",
-      "title": "The Tech Shifts That Defined 2026 through Asharq Al-Awsat’s Interviews with Industry Leaders",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357566",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-28T01:25:47+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "68eb86d4ae623d5d",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-28T01:13:42+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "84e5a7111e9435a9",
-      "title": "Al-Nassr Coach Stresses Importance of Squad Depth, Al-Wasl Coach Hails Players' Performance",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357564",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-28T01:00:56+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "736824cae745c471",
-      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T00:52:59+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "7e5f101d3e0e7276",
-      "title": "Saudi Arabia, Syria Agree on Partnership to Boost Agriculture and Food Security Investment",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357563",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-28T00:52:01+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "bdb2d387cb84daf0",
-      "title": "Coalition Denies Houthi Militia Claims of Targeting Republican Palace in Sanaa",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357562",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-28T00:45:54+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "ed9382858c873edd",
-      "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
-      "summary": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-28T00:41:46+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "3de02c92a2d116fd",
-      "title": "Serbia’s Saicic set to win presidential vote",
-      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T00:37:14+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "2864ffcfe7e358a9",
-      "title": "After France, who will shape the Sahel?",
-      "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T00:33:07+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "1cc743ed0b9427aa",
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T00:17:14+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "6f9485011a09e051",
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US&#039;s relationship with China.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T00:09:28+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "5b7883599d90f2a0",
-      "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
-      "summary": "Gold fell at the start of a holiday-shortened week as the US dollar gained and investors tracked renewed clashes in the Middle East.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-28T00:06:55+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "8e880f827423ac49",
-      "title": "Voters will not wait another decade for change, union chief warns Burnham",
-      "summary": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills",
-      "link": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1",
-      "source": "FT World",
-      "published": "2026-12-28T00:01:00+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "1fba023c16d3d4f8",
-      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
-      "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-28T00:00:00+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "0182e41a6df7c61d",
-      "title": "Trump says China export controls bill will become law without his signature",
-      "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-      "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-      "source": "FT World",
-      "published": "2026-12-27T23:35:47+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "eddec3fdacf820c5",
-      "title": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says",
-      "summary": "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says Trump was informed in advance of&nbsp;Israel’s plan to kill one of Hezbollah’s top commanders and&nbsp;approved the operation on Saturday, according to a Fox News journalist who said he spoke with the US president about the operation.&nbsp; Trump told Trey Yingst that he “was made aware of that strike beforehand, and he liked it and he signed off on it.\" Yingst also reported that the president told Israeli PM Gadi Eisenkot earlier this week that he would like Israel to normalise relations with Syria.&nbsp;",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T23:33:49+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "317e10d5f17d0bd4",
-      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-      "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T23:30:10+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "234570bd6e26883c",
-      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
-      "summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T23:27:04+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "d5a83d5433116cd5",
-      "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
-      "summary": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia Saudi-led coalition forces have “intercepted and destroyed” three Houthi drones launched towards the kingdom, according to spokesperson Colonel Turki Al-Maliki. Al-Maliki said two were launched at Saudi Arabia’s western regions, while another was aimed at Riyadh.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T23:12:51+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "d3a41a1dee1e5228",
-      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-      "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T23:11:19+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "8b0acefb7f22e6f8",
-      "title": "Latest Oil Market News and Analysis for Dec. 28",
-      "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T23:05:58+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "5795f14f258958b1",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T23:05:52+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "5c692fbfa748635a",
-      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-      "summary": "Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T23:03:37+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "b33ff0983bb3d9f1",
-      "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
-      "summary": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T23:00:00+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "32fe623908a03589",
-      "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
-      "summary": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T22:59:02+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "58fdbef2b843cc2b",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T22:57:46+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "2a106ce242a25de3",
-      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-      "summary": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T22:41:07+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "22a81c0541a2b580",
-      "title": "US builds up military presence near Cuba as speculation of strike mounts",
-      "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
-      "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-      "source": "FT World",
-      "published": "2026-12-27T22:38:57+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "3f964090768d369a",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T22:37:54+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "b591cbd377ab4a05",
-      "title": "US asked Iran for direct talks, says senior Iranian official",
-      "summary": "US asked Iran for direct talks, says senior Iranian official US Vice President JD Vance proposed direct talks with Iran earlier this month to try to break a diplomatic stalemate and avert renewed fighting, a senior Iranian official told Reuters on Sunday, but Tehran has yet to respond. The reported overture comes as President Donald Trump's administration and Tehran remain divided over Iran's nuclear program and security guarantees, with diplomatic efforts stalled and the threat of renewed fighting hanging over the Strait of Hormuz, a vital route for global oil supplies. Vance's invitation for",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T22:13:22+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "9827780e7925eb69",
-      "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
-      "summary": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says A tanker was struck by an unknown projectile 18 nautical miles northeast of Oman's Khasab, the United Kingdom Maritime Trade Operations (UKMTO) said on Sunday. It said all crew were reported safe. Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of ⁠Hormuz, ​which carried nearly one-fifth of global ​crude oil supplies before the start of the&nbsp;Iran&nbsp;war. UKMTO WARNING 273-26 Click here to view the full warning⤵️ https://t.co/gs3m3qc65o #MaritimeSecurity #MarSec https://t.co/QhhVfp3iO0 — UKMTO Operati",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T22:10:02+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "f963de370b6d6e04",
-      "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
-      "summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose on haven demand.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T22:04:48+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "48aa3e7230d439fb",
-      "title": "Israeli attacks killed 4,397 killed in Lebanon since last March, report says",
-      "summary": "Israeli attacks killed 4,397 killed in Lebanon since last March, report says The death toll from the Israeli aggression on Lebanon since last March has risen to 4,397, with 12,450 people wounded, Wafa news agency reported, citing the country's ministry of health. In a statement, the ministry said that the Israeli attacks killed&nbsp;8,964 people and injured&nbsp;30,686 others in total since 8 October 2023.&nbsp;",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-killed-4397-killed-lebanon-last-march-report-says",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T21:49:35+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "0c3af1051426f4de",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T21:08:48+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "39dc4642d02f466e",
-      "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
-      "summary": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
-      "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T21:00:27+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "c0e7d7e846c26948",
-      "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-      "summary": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T21:00:00+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "faea8e4348779322",
-      "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-      "summary": "Sunday&#039;s victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T20:50:19+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "bf31a6c7437d0bac",
-      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-      "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T20:45:19+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "bb8f77218aaa257e",
-      "title": "Ex-army spokesman named head of communications for Israeli government",
-      "summary": "Ex-army spokesman named head of communications for Israeli government Former Israeli army spokesman Daniel Hagari, who at one time was the face of Israel's war on Gaza, will be elevated to head of public communications for the government, the prime minister's office announced Sunday. Hagari became a familiar presence on Israeli TV, regularly updating viewers on military operations since the early days of the war. Pending cabinet approval, the reserve brigadier general will now be \"national spokesman for the State of Israel\", new Prime Minister Gadi Eisenkot's office said in a statement, adding",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ex-army-spokesman-named-head-communications-israeli-government",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T20:42:13+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "ed36c45cf7ed836c",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T20:37:26+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "640f792ac2f71047",
-      "title": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
-      "summary": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander Iran on Sunday condemned an Israeli strike in Lebanon that killed the military commander of Hezbollah, calling it a \"terrorist act\". \"This terrorist act, occurring alongside the ongoing crimes of the occupying regime in Gaza and the West Bank, shows that the Zionist regime is gripped by a form of madness,\" Iran's foreign ministry said in a statement.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T20:28:09+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "9c97972a38c30703",
-      "title": "At least 21 killed in crowd crush before French rapper's show in Cameroon",
-      "summary": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon&#8217;s capital where a French rapper was set to perform, the office of the country&#8217;s prime minister said Sunday. The 27-year-old artist Tiakola, who is on a regional tour to promote his new album, had not performed after [&#8230;] The post At least 21 killed in crowd crush before French rapper&#039;s show in Cameroon appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151862-at-least-21-killed-in-crowd-crush-before-french-rappers-show-in-cameroon.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T20:16:41+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "4b10e7b8c5eda1ca",
-      "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-      "summary": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T20:00:00+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "d06bf5d11848fa33",
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "summary": "He has pledged to end their activities within six months.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T19:53:49+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "3e769ad20bb1a8d1",
-      "title": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
-      "summary": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame We earlier reported Houthi-run Al Masirah TV saying that&nbsp;air strikes by the Saudi-led coalition killed 11 people. Yemen's Houthis now say that Saudi strikes killed 18 people at the market in the besieged city of Taiz on Sunday, while government forces instead say a missile fired by the Iran-aligned group had hit the site. The Houthis' Al-Masirah TV station had reported that \"a Saudi air strike targeted the Mafraq market\" in southeast Taiz, later saying \"18 people are dead and 21 others wounded\", including children, acc",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T19:41:22+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "149183159f2e533f",
-      "title": "Moroccan sports journalist & commentator Mohamed Zamane passes away",
-      "summary": "Moroccan sports journalist and commentator Mohamed Zamane passed away on Sunday following a long illness, according to his relatives. The late journalist dedicated the bulk of his professional career to the National Broadcasting and Television Company (SNRT), where he stood out for his experience and expertise in sports commentary. Over several decades, he accompanied Moroccan [&#8230;] The post Moroccan sports journalist &#038; commentator Mohamed Zamane passes away appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151859-moroccan-sports-journalist-commentator-mohamed-zamane-passes-away.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T19:39:51+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "8ca441c87d6853b6",
-      "title": "Hezbollah says commander's killing will have 'dangerous consequences'",
-      "summary": "Hezbollah says commander's killing will have 'dangerous consequences' Hezbollah warned Sunday that Israel's killing of the group's military commander would have \"dangerous consequences\", while also vowing to keep up long-running protests against government efforts to disarm it. Iran called Saturday's deadly strike on commander Mohammad Ali Sharaf a \"terrorist act\", while Lebanon's president condemned the latest Israeli attacks as a \"dangerous escalation\". The Israeli military also said it struck two Hezbollah military sites in the country's east on Sunday, though the Lebanese army said one had",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T19:35:29+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "2673b21a7914647b",
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T19:27:35+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "664d363f167548e7",
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T19:20:39+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "a2c3520cc2b89b69",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T19:07:14+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "893e768c0d17a242",
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T19:04:23+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "1dabe3252264b06a",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says",
-      "summary": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says Forces belonging to Yemen’s internationally recognised government say the Houthis have launched 14 ballistic missiles and several explosive-laden drones towards the city of Taiz over the past 24 hours, according to Al Jazeera. Colonel Majid al-Nuzaili, a spokesman for the government forces, said one of the ballistic missiles landed in a market at the Sharab intersection, located on the northwestern outskirts of the city. A man loads mattresses atop a vehicle carrying people fleeing their neighbourhoods amid advances by",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T19:04:09+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "a9c5ce7a79d1a57f",
-      "title": "Fez court to resume trial of 21 defendants over deadly building collapses",
-      "summary": "A court in Fez is scheduled to resume proceedings on December 29 in the trial of 21 defendants over the collapse of two residential buildings that killed 22 people and injured 16 others in December 2025. The defendants include elected officials, municipal employees, property owners, construction professionals and local authority representatives. The financial crimes chamber [&#8230;] The post Fez court to resume trial of 21 defendants over deadly building collapses appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151865-fez-court-to-resume-trial-of-21-defendants-over-deadly-building-collapses.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T19:00:03+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "77b53232659c58ae",
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-      "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T18:46:51+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "6137b530533c8fb9",
-      "title": "Boulos to Asharq Al-Awsat: Agreement to Unify Libya’s Institutions ‘Within Reach’",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357475",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T18:27:58+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "3b0b2ba87649139e",
-      "title": "Othmani’s post on limits of knowledge follows renewed Benkirane criticism over Israel deal",
-      "summary": "Former Moroccan prime minister Saadeddine El Othmani has published a social media post emphasizing the importance of caution when expressing opinions on matters beyond one’s knowledge, a day after Justice and Development Party (PJD) Secretary-General Abdelilah Benkirane renewed his criticism of El Othmani over signing the agreement to resume relations with Israel. The timing and [&#8230;] The post Othmani’s post on limits of knowledge follows renewed Benkirane criticism over Israel deal appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151853-othmanis-post-on-limits-of-knowledge-follows-renewed-benkirane-criticism-over-israel-deal.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T18:21:33+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "e23c222bf7350c6f",
-      "title": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say",
-      "summary": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say An explosive-laden drone hit a camp on Sunday belonging to an&nbsp;Iranian Kurdish opposition group northwest of Erbil in Iraq, two security sources told Reuters. It was not clear who launched the drone or whether the incident caused any casualties or damage. Iran&nbsp;has repeatedly struck the bases of&nbsp;Iranian Kurdish opposition ‌groups in Iraq's autonomous Kurdistan region, accusing the groups of carrying out attacks in&nbsp;Iran.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T18:16:58+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "62defbaf5a743716",
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T18:04:36+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "aef927cdac8c146b",
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "summary": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "published": "2026-12-27T18:01:45+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "862eaf04bbdb81c2",
-      "title": "Sudan Declares Ethiopia 'Aggressor State'",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357472",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T18:00:54+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "8a0adc729b4082a5",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T17:51:10+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "80f78deb70e802e6",
-      "title": "Israeli Forces Kill Four in Gaza, Including Girl",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357466",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T17:45:17+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "7158bdb7d3ef9171",
-      "title": "Planning for united Ireland to be stepped up, says deputy Irish PM",
-      "summary": "Proposals for ‘next natural step’ towards reunification likely to be presented next year, Simon Harris insists, but UK government dismisses possibility of a border poll",
-      "link": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
-      "source": "FT World",
-      "published": "2026-12-27T17:41:45+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "d64a82616e56917d",
-      "title": "Group of Caribbean Nations Offers to Mediate as Tensions Between US, Cuba Escalate",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357463",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T17:35:27+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "846d34e0b94fc589",
-      "title": "Israeli air strike kills one Palestinian in Gaza",
-      "summary": "Israeli air strike kills one Palestinian in Gaza Israeli air strike on the Jabalia refugee camp in northern Gaza killed one Palestinian , Wafa reported. Medical sources told the agency that several other people were wounded in the attack on the al-Faluja area, on the camp’s western edge.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T17:28:16+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "174b5d2d136b8973",
-      "title": "Saudi Arabia, Oman to Adopt 5-Year Roadmap to Strengthen Economic Partnership",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357458",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T17:21:03+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "e5619640e25ed9e5",
-      "title": "Kremlin’s war against Ukraine spills across borders",
-      "summary": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
-      "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
-      "source": "FT World",
-      "published": "2026-12-27T17:03:44+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "bcca8b797a442c38",
-      "title": "UK’s Vodafone Says Digital Business Hit by Cyberattack",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357454",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T17:02:24+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "f521e0ca0dc54dc9",
-      "title": "Marrakech Airport considers dedicated prayer space for Jewish travelers",
-      "summary": "Marrakech Menara Airport is considering a proposal to establish a dedicated prayer space for Jewish travelers arriving in Morocco or departing for destinations abroad, following discussions between the airport&#8217;s director and a representative of Moroccan Jewish community leaders, Hespress AR has learned. The meeting between airport director Soumia Tabak and the representative focused on creating [&#8230;] The post Marrakech Airport considers dedicated prayer space for Jewish travelers appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151839-marrakech-airport-considers-dedicated-prayer-space-for-jewish-travelers.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T17:00:46+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "34c76492d3848fc5",
-      "title": "Morocco reports no recent detection of COVID-19 or new PJ.2.1 variant",
-      "summary": "Morocco has not recorded an exceptional spread of viruses in recent weeks, with respiratory infections currently circulating in line with the usual seasonal pattern, according to a senior Health Ministry official. Mohamed El Youbi, director of the Ministry of Health and Social Protection’s Directorate of Epidemiology and Disease Control, told Hespress AR that surveillance data [&#8230;] The post Morocco reports no recent detection of COVID-19 or new PJ.2.1 variant appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151847-morocco-reports-no-recent-detection-of-covid-19-or-new-pj-2-1-variant.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T16:57:32+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "6e4b115d6f7661ff",
-      "title": "Alonso Hails Joao Pedro as One of World's Best Strikers",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357453",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T16:51:38+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "b5ad6c6db69d98d7",
-      "title": "Christmas Sunday Special",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jesse Cole. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T16:44:22+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "8fb0a40d415d9425",
-      "title": "Israel Central Bank Chief to Step Down, Warns of Economic Challenges",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357451",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T16:43:31+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "f7febe8ac8c845aa",
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T16:40:24+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "a055e06c8155cbb8",
-      "title": "Israeli genocide devastates healthcare: Gaza records more than 6,500 miscarriages in nine months",
-      "summary": "Israeli genocide devastates healthcare: Gaza records more than 6,500 miscarriages in nine months More than 6,500 miscarriages were recorded in Gaza between January and September, as the destruction of the territory's healthcare system and deteriorating living conditions continue to put pregnant women at risk, according to Palestinian health authorities and the United Nations Population Fund (UNFPA). The figures were revealed by Maher Shamiya, the deputy health minister in Gaza, at an obstetrics and gynaecology conference at al-Shifa Medical Complex in Gaza City on Saturday. More than 6,500 mis",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T16:34:35+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "5a500afceecf8fc9",
-      "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
-      "summary": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Al Masirah did not specify when the attack occurred.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T16:09:40+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "b4b13d475db6e8b9",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-27T16:09:39+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "4d1f86b7a1bf5048",
-      "title": "Egyptian Researcher Named Among 10 People Who Shaped Science in 2026",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357439",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T16:01:31+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "6164fcfd69b7f014",
-      "title": "Riyadh Ranks 2nd Globally in Smart City Tech Innovation for 'Bus On Demand' Service",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357435",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T15:52:30+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "6fb7524c7937f29c",
-      "title": "Historic Linah's Wells Reflect Early Human Settlement Around Water Sources",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357431",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T15:48:05+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "ca34a8928a0d067c",
-      "title": "Moroccan fuel station owners accuse distributors of feeding illegal parallel market",
-      "summary": "Morocco’s National Federation of Fuel Station Owners, Traders and Managers has renewed its opposition to the expansion of the country’s parallel fuel market, warning that the practice is undermining legitimate businesses and distorting competition in the sector. This time, the professional association has directly accused some petroleum distribution companies of potentially supplying fuel to individuals [&#8230;] The post Moroccan fuel station owners accuse distributors of feeding illegal parallel market appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151845-moroccan-fuel-station-owners-accuse-distributors-of-feeding-illegal-parallel-market.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T15:45:03+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "2e974a43060becb8",
-      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-      "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
-      "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-      "source": "FT World",
-      "published": "2026-12-27T15:37:27+00:00",
-      "region": "global",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "faada90d8fdf6b69",
-      "title": "Canned Foods That Support Heart Health and Protect the Body’s Cells",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357430",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T15:34:54+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "879d049adf684d34",
-      "title": "Israeli forces kill young girl in central Gaza",
-      "summary": "Israeli forces kill young girl in central Gaza Israeli forces have killed a young Palestinian girl in central Gaza, according to the Palestinian news agency Wafa. The girl was killed by Israeli gunfire east of Deir el-Balah on Sunday, Wafa reported.&nbsp; This brings the number of Palestinians killed by Israel since the so-called ceasefire in October 2025 to 6,654.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T15:15:22+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "566a517d1426a2aa",
-      "title": "Khenifra hospital promises 'earlier' eye examination after 70-year-old given 2028 appointment",
-      "summary": "A 70-year-old woman in Morocco’s central Khenifra province has been given an appointment for an eye examination on February 2, 2028, more than 13 months after the date on which the appointment was registered, according to a document reviewed by Hespress AR. The appointment was recorded by the ophthalmology department at the provincial hospital on [&#8230;] The post Khenifra hospital promises &#039;earlier&#039; eye examination after 70-year-old given 2028 appointment appeared first on HESPRESS English - Morocco News .",
-      "link": "https://en.hespress.com/151856-khenifra-hospital-promises-earlier-eye-examination-after-70-year-old-given-2028-appointment.html",
-      "source": "Hespress EN",
-      "published": "2026-12-27T15:15:02+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "4b4b18685525396c",
-      "title": "Houthis hit power station in Jeddah, Saudi Arabia",
-      "summary": "Houthis hit power station in Jeddah, Saudi Arabia A Houthi missile has hit a transformer at a power station in Saudi Arabia, according to the spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki. Al-Maliki said the missile hit a power station in Jeddah, which is one of the country's largest cities.&nbsp; The coalition said two missiles were intercepted and destroyed earlier on Sunday.",
-      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
-      "source": "Middle East Eye",
-      "published": "2026-12-27T15:12:21+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "43e02b4403aafc92",
-      "title": "Medvedev Tells Asharq Al-Awsat He Hopes to Face Djokovic in Riyadh",
-      "summary": "",
-      "link": "https://english.aawsat.com/node/5357425",
-      "source": "Asharq Al-Awsat",
-      "published": "2026-12-27T15:07:14+00:00",
-      "region": "mena",
-      "lang": "en",
-      "body": "",
-      "entities": [],
-      "geo_tags": [],
-      "topics": [],
-      "sentiment": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "risk": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      },
-      "hidden_links": [],
-      "arc_to": [],
-      "arc_strength": {
-        "MA": 0.0,
-        "SA": 0.0,
-        "AE": 0.0
-      }
-    },
-    {
-      "id": "b5bb03f2be9f67b5",
-      "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-      "summary": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure. Original filename: 20261227_142608_Bitcoin_Rallies_Near_50_000_as_ChatGPT_Memory_Raises_Privac.mp4 (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-      "source": "Bloomberg Markets",
-      "published": "2026-12-27T14:52:45+00:00",
       "region": "global",
       "lang": "en",
       "body": "",
